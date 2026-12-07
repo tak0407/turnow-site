@@ -17,21 +17,64 @@
       </nav>
     </div>
     <h1>turnow Privacy Policy</h1>
-    <p>Effective November 18, 2026.</p>
+    <p>Effective December 7, 2026 · Version 0.3.0 · Developer: Kyeongtak Kim</p>
   </header>
+
   <section>
-    <h2>Information handled by the app</h2>
-    <p>turnow requires no account. The app does not automatically collect personal information or send it to the developer’s servers. It has no advertising or analytics tools.</p>
-    <p>Timer settings, progress, and the state needed to extend a completed timer are stored on your iPhone. Records from earlier installations are left in place and are not used. Device backups follow your iPhone backup settings.</p>
-    <p>Motion data is processed on your iPhone to determine its orientation. Local notifications and Live Activities follow your preferences and iPhone settings.</p>
+    <h2>1. Scope and core principles</h2>
+    <p>turnow is an iPhone focus timer and stopwatch controlled by device orientation, with on-device focus history. This policy applies to information handling in turnow 0.3.0 (free features and turnow Pro) and visits to this policy page.</p>
+    <p>The app requires no account or sign-in and does not send timer data, focus history, sensor readings, or calendar data to any developer server. It uses no advertising, tracking, or third-party analytics SDKs, and does not sell or share your information for advertising.</p>
   </section>
+
   <section>
-    <h2>Email support</h2>
-    <p>If you email <a href="mailto:tak9447@gmail.com">tak9447@gmail.com</a>, we use your email address and the information you send to respond.</p>
+    <h2>2. Information the app handles</h2>
+    <dl>
+      <dt>Timer settings</dt>
+      <dd>Focus and break durations, rounds, auto-start, sound, dimming options, and calendar auto-save preferences (selected calendar identifier and on/off state) are stored on your device so they remain available when you next open the app.</dd>
+      <dt>Timer state and focus history</dt>
+      <dd>Current timer state (mode, start and end times, round) and confirmed focus sessions of 5 minutes or longer—including actual focus intervals, mode, any optional task title, focus intensity, and notes you choose to enter, and any unresolved save draft—are stored locally in the app's storage on your device. Both the free plan and turnow Pro store records locally in the same way to display weekly (last 7 days) and monthly (Pro) views.</dd>
+      <dt>Device motion and orientation</dt>
+      <dd>While the app is active in the foreground, Core Motion gravity and orientation information is read to detect rotation. Raw sensor readings are not saved to files or sent to the developer. Sensor reading stops when the app becomes inactive.</dd>
+      <dt>Completion notifications and Live Activities</dt>
+      <dd>When allowed, local notifications are scheduled on your device for completion times, and the mode, round, and time are displayed on system surfaces such as the Lock Screen, Dynamic Island, and StandBy. Optional task titles, intensity, and notes are not shown on notifications or Live Activities. No developer-server push notifications are used. Information on the Lock Screen may be visible to people nearby.</dd>
+      <dt>turnow Pro in-app purchases and subscriptions</dt>
+      <dd>Monthly and yearly auto-renewing subscriptions and the one-time lifetime purchase—including billing, renewals, refunds, billing grace periods, and purchase restoration—are processed by Apple through the App Store and StoreKit. The app verifies only Apple-signed entitlement status on your device; the developer does not collect or store your payment card details, billing address, or Apple Account payment credentials.</dd>
+      <dt>Pro automatic Calendar saving (optional)</dt>
+      <dd>Full Calendar Access is requested only when a turnow Pro user opens Settings &gt; Calendar and taps "Connect Calendar". Full access is used solely to list writable calendars so you can choose a destination and, before retrying a save, to check the selected calendar within that focus interval for turnow's own deduplication marker URL (<code>turntimer://calendar-focus/...</code>) to prevent duplicate events. For confirmed sessions of 5+ minutes, turnow writes only the event title ("turnow Focus" / "턴나우 집중"), the actual focus start and end times, and the internal deduplication URL. Optional task titles, focus intensity, and notes stay in on-device app storage only and are not written to Calendar. If saving temporarily fails, unsent intervals wait locally for retry; turning off automatic saving or switching calendars clears pending items, leaving those sessions in on-device history only.</dd>
+    </dl>
+    <p>This app does not access Reminders, Contacts, Photos, Health, or Location.</p>
   </section>
+
   <section>
-    <h2>Support website</h2>
-    <p>This support site has no analytics tools or cookies of its own. GitHub hosts it and may process web requests under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s Privacy Statement</a>.</p>
+    <h2>3. Permissions and your choices</h2>
+    <p>You can change notification and Live Activity permissions anytime in iPhone Settings, and the in-app timer and focus history work without them. Calendar access is requested only when a turnow Pro user chooses to connect a calendar in Settings; you can turn off automatic saving in the app or revoke Calendar permission in iPhone Settings at any time, and manage saved events directly in the Calendar app. Manual mode selection is available when the rotation sensor cannot be used, and sound and automatic dimming can be turned off in Settings.</p>
+  </section>
+
+  <section>
+    <h2>4. Retention, deletion, and device backups</h2>
+    <p>Settings, timer state, focus history (including optional details), and pending calendar items are kept in the app's storage on your device. Deleting the app deletes its local app data. Offloading an app in iOS may keep its data and is different from deleting it. The developer cannot access, read, or delete your on-device data.</p>
+    <p>The app has no built-in iCloud sync. Depending on your settings, app data may be included in iCloud or computer device backups. Retention, deletion, and restoration of backup copies are controlled by you and Apple's backup settings; the developer cannot access those backups. If you choose a synced calendar (such as iCloud or Google Calendar) for Pro automatic calendar saving, events saved to that calendar are subject to your calendar provider's policies.</p>
+  </section>
+
+  <section>
+    <h2>5. Information you provide for support</h2>
+    <p>If you email support, the developer receives your email address, message, and any attachments you choose to send. This information is used only to respond and resolve the issue, and is deleted when the matter is resolved unless retention is required by law. Please avoid sending sensitive information or unnecessary personal material. You can also request access, correction, or deletion of support information using the contact below.</p>
+  </section>
+
+  <section>
+    <h2>6. This page and external services</h2>
+    <p>This policy page is hosted on GitHub Pages. GitHub logs and stores visitors' IP addresses for security purposes. See the <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages documentation</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. This page includes no advertising or visitor analytics scripts and loads no external fonts.</p>
+    <p>Apple's operating system, backup, and App Store purchase and subscription services are subject to <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+  </section>
+
+  <section>
+    <h2>7. Changes</h2>
+    <p>If information handling changes, this page and its effective date will be updated, with notice where needed.</p>
+  </section>
+
+  <section>
+    <h2>8. Contact</h2>
+    <p>Privacy contact: Kyeongtak Kim<br>Email: <a href="mailto:tak9447@gmail.com">tak9447@gmail.com</a></p>
   </section>
 </main>
 <footer><a href="../../en/">Back to support</a></footer>
