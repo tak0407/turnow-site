@@ -23,3 +23,5 @@ li { margin: 8px 0; }
 a { color: #ffb27e; overflow-wrap: anywhere; }
 a:focus-visible { outline: 2px solid #ff9c5c; outline-offset: 4px; }
 footer { padding-top: 24px; padding-bottom: 48px; font-size: .9rem; }
+.store-badge { display: inline-block; }
+.store-badge img { display: block; height: 40px; width: auto; }
